@@ -1,0 +1,101 @@
+product_id,title,description,category,price
+1,Wireless Bluetooth Headphones,Noise-cancelling over-ear headphones with 30h battery life and premium sound quality,Electronics,1999
+2,Running Shoes,Lightweight running shoes with breathable mesh and cushioned sole for comfortable runs,Footwear,2499
+3,Casual Cotton T-Shirt,100% cotton t-shirt available in multiple colors with regular fit,Apparel,499
+4,Smartphone Stand,Adjustable aluminum smartphone stand with anti-slip base for desk or table,Gadgets,399
+5,Laptop Backpack,Water-resistant laptop backpack with multiple compartments and USB charging port,Apparel,1799
+6,Fitness Tracker Watch,Smart fitness tracker with heart rate monitor sleep tracking and 7-day battery,Electronics,3499
+7,Leather Formal Shoes,Premium leather formal shoes with cushioned insole perfect for office wear,Footwear,3999
+8,Wireless Mouse,Ergonomic wireless mouse with silent clicks and long battery life,Gadgets,799
+9,Portable Bluetooth Speaker,Compact waterproof Bluetooth speaker with 12h playtime and deep bass,Electronics,1499
+10,Sports Joggers,Comfortable sports joggers with elastic waistband and zippered pockets,Apparel,899
+11,USB-C Hub Adapter,7-in-1 USB-C hub with HDMI SD card reader and multiple USB ports,Gadgets,1299
+12,Winter Jacket,Warm winter jacket with hood water-resistant fabric and thermal insulation,Apparel,2999
+13,Fitness Smartwatch,"Water-resistant smartwatch with heart rate tracking, step counter, and sleep monitoring Easy to carry while travelling.",Electronics,3685
+14,Leather Wallet,Compact bi-fold leather wallet with multiple card slots and coin pocket,Gadgets,477
+15,Gaming Mouse,Ergonomic USB gaming mouse with adjustable DPI and extra side buttons for quick actions,Gadgets,2222
+16,USB-C Charging Cable,Durable braided USB-C cable compatible with fast charging adapters and phones Ideal for students and professionals.,Gadgets,783
+17,USB-C Charging Cable,Durable braided USB-C cable compatible with fast charging adapters and phones Ideal for students and professionals.,Gadgets,799
+18,Office Chair,Ergonomic office chair with lumbar support cushion and adjustable height,Gadgets,8297
+19,Laptop Cooling Pad,Multi-fan laptop cooling pad with adjustable stand and LED indicators Offers good value for money.,Gadgets,2319
+20,Hooded Sweatshirt,"Soft fleece hoodie with kangaroo pocket, ideal for winters and casual wear Designed to be lightweight and durable.",Apparel,2497
+21,Office Chair,Ergonomic office chair with lumbar support cushion and adjustable height Designed to be lightweight and durable.,Gadgets,4750
+22,Fitness Smartwatch,"Water-resistant smartwatch with heart rate tracking, step counter, and sleep monitoring Designed to be lightweight and durable.",Electronics,2078
+23,Classic Polo T-Shirt,Regular fit polo t-shirt made with soft breathable cotton fabric Suitable for everyday use.,Apparel,1033
+24,Noise-Isolating In-Ear Earphones,"Wired in-ear earphones with inline mic and tangle-free cable, ideal for music and calls Designed to be lightweight and durable.",Electronics,469
+25,USB-C Charging Cable,Durable braided USB-C cable compatible with fast charging adapters and phones Designed to be lightweight and durable.,Gadgets,637
+26,Wireless Earbuds,"True wireless earbuds with charging case, touch controls, and passive noise isolation",Electronics,1069
+27,Classic Polo T-Shirt,Regular fit polo t-shirt made with soft breathable cotton fabric,Apparel,1991
+28,Casual Slip-On Shoes,Comfortable slip-on shoes for daily wear with anti-skid sole Offers good value for money.,Footwear,761
+29,Leather Wallet,Compact bi-fold leather wallet with multiple card slots and coin pocket Ideal for students and professionals.,Gadgets,665
+30,Gaming Mouse,Ergonomic USB gaming mouse with adjustable DPI and extra side buttons for quick actions Easy to carry while travelling.,Gadgets,2048
+31,USB-C Charging Cable,Durable braided USB-C cable compatible with fast charging adapters and phones Easy to carry while travelling.,Gadgets,245
+32,Hooded Sweatshirt,"Soft fleece hoodie with kangaroo pocket, ideal for winters and casual wear",Apparel,1690
+33,Mechanical Gaming Keyboard,RGB backlit mechanical keyboard with blue switches and full anti-ghosting support Easy to carry while travelling.,Electronics,2706
+34,Mechanical Gaming Keyboard,RGB backlit mechanical keyboard with blue switches and full anti-ghosting support,Electronics,4280
+35,Portable Power Bank,"10,000 mAh power bank with dual USB output and fast charging support",Electronics,2437
+36,Bluetooth Soundbar,Compact Bluetooth soundbar for TV and mobile with deep bass and multiple input modes Offers good value for money.,Electronics,6455
+37,Gaming Mouse,Ergonomic USB gaming mouse with adjustable DPI and extra side buttons for quick actions Easy to carry while travelling.,Gadgets,1891
+38,Gaming Mouse,Ergonomic USB gaming mouse with adjustable DPI and extra side buttons for quick actions Suitable for everyday use.,Gadgets,1191
+39,Hooded Sweatshirt,"Soft fleece hoodie with kangaroo pocket, ideal for winters and casual wear Designed to be lightweight and durable.",Apparel,839
+40,Portable Power Bank,"10,000 mAh power bank with dual USB output and fast charging support Suitable for everyday use.",Electronics,2253
+41,Fitness Smartwatch,"Water-resistant smartwatch with heart rate tracking, step counter, and sleep monitoring Suitable for everyday use.",Electronics,2601
+42,Classic Polo T-Shirt,Regular fit polo t-shirt made with soft breathable cotton fabric Offers good value for money.,Apparel,1677
+43,Running Shorts,Lightweight quick-dry running shorts with elastic waistband and inner lining Easy to carry while travelling.,Apparel,851
+44,Running Shorts,Lightweight quick-dry running shorts with elastic waistband and inner lining Designed to be lightweight and durable.,Apparel,878
+45,Office Chair,Ergonomic office chair with lumbar support cushion and adjustable height Designed to be lightweight and durable.,Gadgets,2991
+46,Hooded Sweatshirt,"Soft fleece hoodie with kangaroo pocket, ideal for winters and casual wear Ideal for students and professionals.",Apparel,868
+47,Bluetooth Soundbar,Compact Bluetooth soundbar for TV and mobile with deep bass and multiple input modes Designed to be lightweight and durable.,Electronics,4329
+48,Hooded Sweatshirt,"Soft fleece hoodie with kangaroo pocket, ideal for winters and casual wear",Apparel,854
+49,Gaming Mouse,Ergonomic USB gaming mouse with adjustable DPI and extra side buttons for quick actions Ideal for students and professionals.,Gadgets,1025
+50,Fitness Smartwatch,"Water-resistant smartwatch with heart rate tracking, step counter, and sleep monitoring Designed to be lightweight and durable.",Electronics,4443
+51,Sports Sneakers,Breathable sports sneakers with cushioned sole for running and gym workouts Designed to be lightweight and durable.,Footwear,2541
+52,USB-C Charging Cable,Durable braided USB-C cable compatible with fast charging adapters and phones,Gadgets,731
+53,Wireless Earbuds,"True wireless earbuds with charging case, touch controls, and passive noise isolation Designed to be lightweight and durable.",Electronics,1630
+54,Laptop Cooling Pad,Multi-fan laptop cooling pad with adjustable stand and LED indicators Easy to carry while travelling.,Gadgets,1347
+55,Leather Wallet,Compact bi-fold leather wallet with multiple card slots and coin pocket,Gadgets,1407
+56,Portable Power Bank,"10,000 mAh power bank with dual USB output and fast charging support Designed to be lightweight and durable.",Electronics,1144
+57,Fitness Smartwatch,"Water-resistant smartwatch with heart rate tracking, step counter, and sleep monitoring Designed to be lightweight and durable.",Electronics,3042
+58,Classic Polo T-Shirt,Regular fit polo t-shirt made with soft breathable cotton fabric Offers good value for money.,Apparel,1552
+59,Formal Leather Belt,Genuine leather reversible belt suitable for office and formal occasions Suitable for everyday use.,Apparel,1217
+60,Portable Power Bank,"10,000 mAh power bank with dual USB output and fast charging support Offers good value for money.",Electronics,2264
+61,Formal Leather Belt,Genuine leather reversible belt suitable for office and formal occasions Ideal for students and professionals.,Apparel,648
+62,Formal Leather Belt,Genuine leather reversible belt suitable for office and formal occasions,Apparel,1252
+63,Hooded Sweatshirt,"Soft fleece hoodie with kangaroo pocket, ideal for winters and casual wear Easy to carry while travelling.",Apparel,1543
+64,Sports Sneakers,Breathable sports sneakers with cushioned sole for running and gym workouts Offers good value for money.,Footwear,1255
+65,Travel Duffel Bag,Spacious duffel bag with shoulder strap suitable for weekend trips and gym Suitable for everyday use.,Apparel,3223
+66,Mechanical Gaming Keyboard,RGB backlit mechanical keyboard with blue switches and full anti-ghosting support Easy to carry while travelling.,Electronics,3185
+67,Noise-Isolating In-Ear Earphones,"Wired in-ear earphones with inline mic and tangle-free cable, ideal for music and calls Suitable for everyday use.",Electronics,649
+68,Hooded Sweatshirt,"Soft fleece hoodie with kangaroo pocket, ideal for winters and casual wear Ideal for students and professionals.",Apparel,1048
+69,Mechanical Gaming Keyboard,RGB backlit mechanical keyboard with blue switches and full anti-ghosting support Suitable for everyday use.,Electronics,3178
+70,Travel Duffel Bag,Spacious duffel bag with shoulder strap suitable for weekend trips and gym Offers good value for money.,Apparel,2222
+71,Running Shorts,Lightweight quick-dry running shorts with elastic waistband and inner lining Ideal for students and professionals.,Apparel,432
+72,Slim Fit Jeans,Stretchable slim fit denim jeans with five-pocket styling Offers good value for money.,Apparel,1626
+73,USB-C Charging Cable,Durable braided USB-C cable compatible with fast charging adapters and phones Easy to carry while travelling.,Gadgets,610
+74,Portable Power Bank,"10,000 mAh power bank with dual USB output and fast charging support Suitable for everyday use.",Electronics,1107
+75,Travel Duffel Bag,Spacious duffel bag with shoulder strap suitable for weekend trips and gym Offers good value for money.,Apparel,3191
+76,Portable Power Bank,"10,000 mAh power bank with dual USB output and fast charging support Easy to carry while travelling.",Electronics,1619
+77,Classic Polo T-Shirt,Regular fit polo t-shirt made with soft breathable cotton fabric Ideal for students and professionals.,Apparel,1317
+78,Portable Power Bank,"10,000 mAh power bank with dual USB output and fast charging support Designed to be lightweight and durable.",Electronics,1013
+79,Slim Fit Jeans,Stretchable slim fit denim jeans with five-pocket styling Easy to carry while travelling.,Apparel,1779
+80,Classic Polo T-Shirt,Regular fit polo t-shirt made with soft breathable cotton fabric Offers good value for money.,Apparel,1350
+81,Classic Polo T-Shirt,Regular fit polo t-shirt made with soft breathable cotton fabric Offers good value for money.,Apparel,1495
+82,Formal Leather Belt,Genuine leather reversible belt suitable for office and formal occasions Ideal for students and professionals.,Apparel,506
+83,Sports Sneakers,Breathable sports sneakers with cushioned sole for running and gym workouts Offers good value for money.,Footwear,2942
+84,Slim Fit Jeans,Stretchable slim fit denim jeans with five-pocket styling Designed to be lightweight and durable.,Apparel,2600
+85,Travel Duffel Bag,Spacious duffel bag with shoulder strap suitable for weekend trips and gym Easy to carry while travelling.,Apparel,1788
+86,Sports Sneakers,Breathable sports sneakers with cushioned sole for running and gym workouts,Footwear,1201
+87,Leather Wallet,Compact bi-fold leather wallet with multiple card slots and coin pocket Ideal for students and professionals.,Gadgets,1300
+88,Hooded Sweatshirt,"Soft fleece hoodie with kangaroo pocket, ideal for winters and casual wear",Apparel,1101
+89,Formal Leather Belt,Genuine leather reversible belt suitable for office and formal occasions Easy to carry while travelling.,Apparel,1327
+90,Slim Fit Jeans,Stretchable slim fit denim jeans with five-pocket styling Easy to carry while travelling.,Apparel,2928
+91,Formal Leather Belt,Genuine leather reversible belt suitable for office and formal occasions Suitable for everyday use.,Apparel,1247
+92,Fitness Smartwatch,"Water-resistant smartwatch with heart rate tracking, step counter, and sleep monitoring Suitable for everyday use.",Electronics,3956
+93,Portable Power Bank,"10,000 mAh power bank with dual USB output and fast charging support Designed to be lightweight and durable.",Electronics,1278
+94,Noise-Isolating In-Ear Earphones,"Wired in-ear earphones with inline mic and tangle-free cable, ideal for music and calls",Electronics,304
+95,Mechanical Gaming Keyboard,RGB backlit mechanical keyboard with blue switches and full anti-ghosting support Designed to be lightweight and durable.,Electronics,2942
+96,Running Shorts,Lightweight quick-dry running shorts with elastic waistband and inner lining,Apparel,1025
+97,Laptop Cooling Pad,Multi-fan laptop cooling pad with adjustable stand and LED indicators Suitable for everyday use.,Gadgets,2153
+98,Sports Sneakers,Breathable sports sneakers with cushioned sole for running and gym workouts Easy to carry while travelling.,Footwear,1374
+99,Casual Slip-On Shoes,Comfortable slip-on shoes for daily wear with anti-skid sole Easy to carry while travelling.,Footwear,1753
+100,Noise-Isolating In-Ear Earphones,"Wired in-ear earphones with inline mic and tangle-free cable, ideal for music and calls Easy to carry while travelling.",Electronics,403

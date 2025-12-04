@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Search Demo</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            padding: 20px;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        
+        .header {
+            text-align: center;
+            color: white;
+            margin-bottom: 30px;
+        }
+        
+        .header h1 {
+            font-size: 2.5em;
+            margin-bottom: 10px;
+        }
+        
+        .search-panel {
+            background: white;
+            border-radius: 15px;
+            padding: 30px;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.3);
+            margin-bottom: 30px;
+        }
+        
+        .search-row {
+            display: flex;
+            gap: 15px;
+            margin-bottom: 20px;
+        }
+        
+        .search-input {
+            flex: 1;
+            padding: 15px;
+            font-size: 16px;
+            border: 2px solid #ddd;
+            border-radius: 8px;
+            outline: none;
+        }
+        
+        .search-input:focus {
+            border-color: #667eea;
+        }
+        
+        .search-button {
+            padding: 15px 40px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            border: none;
+            border-radius: 8px;
+            font-size: 16px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: transform 0.2s;
+        }
+        
+        .search-button:hover {
+            transform: translateY(-2px);
+        }
+        
+        .controls {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+        }
+        
+        .control-group {
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+        }
+        
+        label {
+            font-weight: 600;
+            color: #333;
+            font-size: 14px;
+        }
+        
+        select, input[type="range"] {
+            padding: 10px;
+            border: 2px solid #ddd;
+            border-radius: 8px;
+            font-size: 14px;
+        }
+        
+        .alpha-value {
+            color: #667eea;
+            font-weight: bold;
+        }
+        
+        .results-info {
+            background: white;
+            padding: 15px 30px;
+            border-radius: 10px;
+            margin-bottom: 20px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.2);
+        }
+        
+        .results-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+            gap: 20px;
+        }
+        
+        .product-card {
+            background: white;
+            border-radius: 12px;
+            padding: 20px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.2);
+            transition: transform 0.2s, box-shadow 0.2s;
+        }
+        
+        .product-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+        }
+        
+        .product-title {
+            font-size: 1.3em;
+            font-weight: bold;
+            color: #333;
+            margin-bottom: 10px;
+        }
+        
+        .product-description {
+            color: #666;
+            margin-bottom: 15px;
+            line-height: 1.5;
+        }
+        
+        .product-meta {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-top: 1px solid #eee;
+            padding-top: 15px;
+        }
+        
+        .product-category {
+            background: #667eea;
+            color: white;
+            padding: 5px 12px;
+            border-radius: 20px;
+            font-size: 0.85em;
+            font-weight: 600;
+        }
+        
+        .product-price {
+            font-size: 1.5em;
+            font-weight: bold;
+            color: #764ba2;
+        }
+        
+        .product-score {
+            text-align: center;
+            margin-top: 10px;
+            padding-top: 10px;
+            border-top: 1px solid #eee;
+        }
+        
+        .score-label {
+            font-size: 0.85em;
+            color: #666;
+        }
+        
+        .score-value {
+            font-size: 1.2em;
+            font-weight: bold;
+            color: #667eea;
+        }
+        
+        .loading {
+            text-align: center;
+            color: white;
+            font-size: 1.2em;
+            padding: 40px;
+        }
+        
+        .error {
+            background: #ff6b6b;
+            color: white;
+            padding: 20px;
+            border-radius: 10px;
+            margin-bottom: 20px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>🔍 Smart Search</h1>
+            <p>Hybrid Semantic + Keyword Search Engine</p>
+        </div>
+        
+        <div class="search-panel">
+            <div class="search-row">
+                <input type="text" id="searchInput" class="search-input" 
+                       placeholder="Search for products... (e.g., wireless headphones)" 
+                       value="wireless noise cancelling">
+                <button class="search-button" onclick="performSearch()">Search</button>
+            </div>
+            
+            <div class="controls">
+                <div class="control-group">
+                    <label for="categorySelect">Category Filter</label>
+                    <select id="categorySelect">
+                        <option value="">All Categories</option>
+                        <option value="Electronics">Electronics</option>
+                        <option value="Footwear">Footwear</option>
+                        <option value="Apparel">Apparel</option>
+                        <option value="Gadgets">Gadgets</option>
+                    </select>
+                </div>
+                
+                <div class="control-group">
+                    <label for="alphaSlider">
+                        Search Balance: <span class="alpha-value" id="alphaValue">0.6</span>
+                        <span style="font-weight: normal; color: #666; font-size: 12px;">
+                            (0 = keyword only, 1 = semantic only)
+                        </span>
+                    </label>
+                    <input type="range" id="alphaSlider" min="0" max="1" step="0.1" value="0.6" 
+                           oninput="document.getElementById('alphaValue').textContent = this.value">
+                </div>
+            </div>
+        </div>
+        
+        <div id="resultsContainer"></div>
+    </div>
+    
+    <script>
+        // Allow search on Enter key
+        document.getElementById('searchInput').addEventListener('keypress', function(e) {
+            if (e.key === 'Enter') {
+                performSearch();
+            }
+        });
+        
+        async function performSearch() {
+            const query = document.getElementById('searchInput').value;
+            const alpha = document.getElementById('alphaSlider').value;
+            const category = document.getElementById('categorySelect').value;
+            const resultsContainer = document.getElementById('resultsContainer');
+            
+            if (!query.trim()) {
+                alert('Please enter a search query');
+                return;
+            }
+            
+            // Show loading
+            resultsContainer.innerHTML = '<div class="loading">Searching...</div>';
+            
+            try {
+                // Build URL
+                let url = `http://127.0.0.1:8000/search?q=${encodeURIComponent(query)}&k=12&alpha=${alpha}`;
+                if (category) {
+                    url += `&category=${encodeURIComponent(category)}`;
+                }
+                
+                // Fetch results
+                const response = await fetch(url);
+                const data = await response.json();
+                
+                // Display results
+                displayResults(data);
+            } catch (error) {
+                resultsContainer.innerHTML = `
+                    <div class="error">
+                        <h3>Error:</h3>
+                        <p>${error.message}</p>
+                        <p style="margin-top: 10px; font-size: 0.9em;">
+                            Make sure the API is running at http://127.0.0.1:8000
+                        </p>
+                    </div>
+                `;
+            }
+        }
+        
+        function displayResults(data) {
+            const resultsContainer = document.getElementById('resultsContainer');
+            
+            if (data.count === 0) {
+                resultsContainer.innerHTML = `
+                    <div class="results-info">
+                        <p>No results found for "<strong>${data.query}</strong>"</p>
+                    </div>
+                `;
+                return;
+            }
+            
+            let html = `
+                <div class="results-info">
+                    <strong>${data.count}</strong> results found for "<strong>${data.query}</strong>"
+                    ${data.category ? ` in category <strong>${data.category}</strong>` : ''}
+                    (α=${data.alpha})
+                </div>
+                <div class="results-grid">
+            `;
+            
+            data.results.forEach(product => {
+                html += `
+                    <div class="product-card">
+                        <div class="product-title">${product.title}</div>
+                        <div class="product-description">${product.description}</div>
+                        <div class="product-meta">
+                            <span class="product-category">${product.category}</span>
+                            <span class="product-price">₹${product.price.toFixed(0)}</span>
+                        </div>
+                        <div class="product-score">
+                            <span class="score-label">Relevance Score: </span>
+                            <span class="score-value">${product.score.toFixed(3)}</span>
+                        </div>
+                    </div>
+                `;
+            });
+            
+            html += '</div>';
+            resultsContainer.innerHTML = html;
+        }
+        
+        // Perform initial search on page load
+        window.addEventListener('load', () => {
+            performSearch();
+        });
+    </script>
+</body>
+</html>
